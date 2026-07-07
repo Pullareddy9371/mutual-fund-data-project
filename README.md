@@ -1,3 +1,102 @@
+# 📊 BlueStock Mutual Fund Analytics Capstone Project
+
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![SQLite](https://img.shields.io/badge/SQLite-Database-green?logo=sqlite)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-orange?logo=pandas)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
+
+## 📌 Project Overview
+
+This project is an end-to-end Mutual Fund Analytics solution developed as part of the BlueStock Data Analyst Internship.
+
+It includes:
+
+- ETL Pipeline
+- Data Cleaning
+- SQLite Database
+- Exploratory Data Analysis (EDA)
+- Performance Analytics
+- Advanced Analytics
+- Power BI Dashboard
+- Business Insights
+
+## 🛠 Technologies Used
+
+- Python
+- Pandas
+- SQLite
+- Jupyter Notebook
+- Power BI
+- Git & GitHub
+- VS Code
+
+## 📊 Dashboard
+
+The interactive Power BI dashboard has also been exported as **Dashboard.pdf** for easy viewing and sharing without requiring Power BI Desktop.
+
+Dashboard includes:
+
+- Fund Performance
+- NAV Trend
+- AUM Analysis
+- SIP Analysis
+- Portfolio Holdings
+- Risk Metrics
+- Mutual Fund Recommendations
+
+## 📁 Project Structure
+
+```text
+mutual-fund-data-project/
+│
+├── config/
+├── dashboard/
+├── data/
+├── logs/
+├── notebooks/
+├── reports/
+├── scripts/
+├── sql/
+├── README.md
+├── requirements.txt
+└── run.py
+```
+
+## 🚀 Features
+
+- Automated ETL Pipeline
+- Data Validation
+- SQLite Database Integration
+- Interactive Power BI Dashboard
+- Performance Analytics
+- Risk Analysis
+- Mutual Fund Recommendation System
+- Portfolio Concentration Analysis (HHI)
+
+## 📊 Outputs
+
+- Cleaned CSV Files
+- SQLite Database
+- EDA Charts
+- Rolling Sharpe Ratio
+- Fund Recommendations
+- HHI Report
+- Power BI Dashboard
+
+## 👨‍💻 Author
+
+**Pulla Reddy Onteddu**
+
+BlueStock Data Analyst Intern
+
+GitHub: https://github.com/PullaReddy_9371
+
+LinkedIn: https://www.linkedin.com/in/ONTEDDU PULLAREDDY
+
+
+
 # Mutual Fund Data Project
 
 ## Day 1 Completed
@@ -127,3 +226,104 @@ notebooks/
 * ✅ fund_scorecard.csv
 * ✅ alpha_beta.csv
 * ✅ tracking_error.csv
+
+
+# Day 5 – Power BI Dashboard Development
+
+## Objective
+Built an interactive Power BI dashboard for Mutual Fund Industry Analysis.
+
+## Tasks Completed
+- Created a 4-page Power BI dashboard.
+- Designed an Industry Overview page with KPI cards.
+- Added Fund House Analysis dashboard.
+- Built Investor Analytics dashboard.
+- Created SIP & Market Trends dashboard.
+- Added interactive slicers for Year, Category, Fund House, State, Age Group, and City Tier.
+- Created Line, Bar, Area, Donut, and Clustered Bar charts.
+- Applied filters and Top-N analysis.
+- Exported the dashboard as PDF.
+- Saved the final Power BI report (.pbix).
+
+## Deliverables
+- bluestock_mf_dashboard.pbix
+- dashboard.pdf
+
+
+# Day 6 – Advanced Mutual Fund Analytics
+
+## Objective
+Performed advanced financial analytics using Python, Pandas, NumPy, and Matplotlib.
+
+## Tasks Completed
+
+### 1. Historical VaR & CVaR
+- Calculated 95% Historical Value at Risk (VaR).
+- Calculated Conditional Value at Risk (CVaR).
+- Generated report for all mutual fund schemes.
+- Exported:
+  - reports/var_cvar_report.csv
+
+### 2. Rolling 90-Day Sharpe Ratio
+- Calculated rolling mean and rolling standard deviation.
+- Computed annualized Sharpe Ratio.
+- Generated Rolling Sharpe Ratio chart.
+- Exported:
+  - reports/rolling_sharpe_chart.png
+
+### 3. Investor Cohort Analysis
+- Grouped investors by first transaction year.
+- Calculated:
+  - Average SIP Amount
+  - Total Investment
+  - Investor Count
+- Exported:
+  - reports/investor_cohort_analysis.csv
+
+### 4. SIP Continuity Analysis
+- Calculated average gap between SIP transactions.
+- Identified investors with gaps greater than 35 days.
+- Flagged "At-Risk" investors.
+- Exported:
+  - reports/sip_continuity_report.csv
+
+### 5. Mutual Fund Recommendation System
+- Built a simple recommendation engine.
+- Recommended Top 3 funds based on:
+  - Risk Grade
+  - Sharpe Ratio
+- Exported:
+  - reports/fund_recommendations.csv
+
+### 6. Portfolio Concentration Analysis
+- Calculated Herfindahl-Hirschman Index (HHI).
+- Classified portfolios as:
+  - Highly Diversified
+  - Moderately Concentrated
+  - Highly Concentrated
+- Exported:
+  - reports/hhi_report.csv
+
+### 7. Advanced Insights
+Documented insights including:
+- Highest VaR funds.
+- Best Sharpe Ratio funds.
+- Investor cohort trends.
+- SIP continuity observations.
+- Portfolio concentration analysis.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Jupyter Notebook
+
+## Deliverables
+- notebooks/Advanced_Analytics.ipynb
+- reports/var_cvar_report.csv
+- reports/rolling_sharpe_chart.png
+- reports/investor_cohort_analysis.csv
+- reports/sip_continuity_report.csv
+- reports/fund_recommendations.csv
+- reports/hhi_report.csv
